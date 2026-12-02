@@ -1,0 +1,674 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-01T11:16:42Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 102532647,
+  "tags": {
+    "name": "Hiranandani Estate",
+    "place": "suburb",
+    "wikidata": "Q5769388"
+  }
+},
+{
+  "type": "way",
+  "id": 935449393,
+  "tags": {
+    "name": "Palava Phase 2",
+    "operator": "Lodha",
+    "place": "suburb",
+    "residential": "urban"
+  }
+},
+{
+  "type": "way",
+  "id": 937092447,
+  "tags": {
+    "name": "Sector 11",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 937239810,
+  "tags": {
+    "name": "Sector 27",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 937239811,
+  "tags": {
+    "name": "Sector 26",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 937239812,
+  "tags": {
+    "name": "Sector 24",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 937239813,
+  "tags": {
+    "name": "Sector 23",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 937239814,
+  "tags": {
+    "name": "Sector 21",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 937239816,
+  "tags": {
+    "name": "Sector 18",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 937239817,
+  "tags": {
+    "name": "Sector 17",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 937239818,
+  "tags": {
+    "name": "Sector 15",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 937239819,
+  "tags": {
+    "name": "Sector 14",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 937239820,
+  "tags": {
+    "name": "Sector 13",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 937239821,
+  "tags": {
+    "name": "Sector 12",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 937239822,
+  "tags": {
+    "name": "Sector 8",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 937239823,
+  "tags": {
+    "name": "Sector 9",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 937239824,
+  "tags": {
+    "name": "Sector 5",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 937239825,
+  "tags": {
+    "name": "Sector 3",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 937239826,
+  "tags": {
+    "name": "Sector 4",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 937239827,
+  "tags": {
+    "name": "Sector 1",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 937239828,
+  "tags": {
+    "name": "Sector 10",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "way",
+  "id": 986768750,
+  "tags": {
+    "landuse": "residential",
+    "name": "Seawoods NRI Complex",
+    "place": "neighbourhood",
+    "residential": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1016631783,
+  "tags": {
+    "name": "Sector 1",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "relation",
+  "id": 1950884,
+  "tags": {
+    "ISO3166-2": "IN-MH",
+    "admin_level": "4",
+    "alt_name": "Maharastra",
+    "boundary": "administrative",
+    "is_in:country": "India",
+    "is_in:country_code": "IN",
+    "name": "Maharashtra",
+    "name:ar": "ماهاراشترا",
+    "name:cs": "Maháráštra",
+    "name:de": "Maharashtra",
+    "name:el": "Μαχαράστρα",
+    "name:en": "Maharashtra",
+    "name:es": "Maharastra",
+    "name:fr": "Maharashtra",
+    "name:hi": "महाराष्ट्र",
+    "name:ja": "マハーラーシュトラ州",
+    "name:kn": "ಮಹಾರಾಷ್ಟ್ರ",
+    "name:ko": "마하라슈트라",
+    "name:ku": "Maharaştra",
+    "name:ml": "മഹാരാഷ്ട്ര",
+    "name:mr": "महाराष्ट्र",
+    "name:pa": "ਮਹਾਰਾਸ਼ਟਰ",
+    "name:ru": "Махараштра",
+    "name:ta": "மகாராட்டிரம்",
+    "name:uk": "Магараштра",
+    "name:yue": "馬哈拉施特拉邦",
+    "name:zh": "马哈拉施特拉邦",
+    "place": "state",
+    "population": "126189673",
+    "population:date": "2011",
+    "ref": "MH",
+    "ref:LGD:state": "27",
+    "type": "boundary",
+    "website": "https://www.maharashtra.gov.in/",
+    "wikidata": "Q1191",
+    "wikipedia": "en:Maharashtra"
+  }
+},
+{
+  "type": "relation",
+  "id": 7117887,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Dombivali",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 7119985,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Kulgaon Badlapur",
+    "type": "boundary",
+    "wikidata": "Q588612",
+    "wikipedia": "en:Badlapur"
+  }
+},
+{
+  "type": "relation",
+  "id": 7120000,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Thane",
+    "name:ar": "تهاني",
+    "name:en": "Thane",
+    "name:hi": "ठाणे",
+    "name:ja": "ターネー",
+    "name:mr": "ठाणे",
+    "name:pa": "ਥਾਣੇ",
+    "type": "boundary",
+    "wikidata": "Q207749",
+    "wikipedia": "en:Thane"
+  }
+},
+{
+  "type": "relation",
+  "id": 7885386,
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "T Ward",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 7885387,
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "S Ward",
+    "route": "foot",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 7885388,
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "N Ward",
+    "name:ur": "این وارڈ",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 7885392,
+  "tags": {
+    "admin_level": "10",
+    "boundary": "administrative",
+    "name": "M/E Ward",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 7888964,
+  "tags": {
+    "admin_level": "9",
+    "boundary": "administrative",
+    "name": "Mumbai Zone 6",
+    "name:en": "Mumbai Zone 6",
+    "name:hi": "मुंबई झोन ६",
+    "name:mr": "मुंबई झोन ६",
+    "name:ur": "زون 6",
+    "type": "boundary",
+    "wikidata": "Q119171087"
+  }
+},
+{
+  "type": "relation",
+  "id": 7888965,
+  "tags": {
+    "admin_level": "9",
+    "boundary": "administrative",
+    "name": "Mumbai Zone 5",
+    "name:en": "Mumbai Zone 5",
+    "name:hi": "मुंबई झोन ५",
+    "name:mr": "मुंबई झोन ५",
+    "name:ur": "زون 5",
+    "type": "boundary",
+    "wikidata": "Q119170724"
+  }
+},
+{
+  "type": "relation",
+  "id": 7964375,
+  "tags": {
+    "admin_level": "5",
+    "boundary": "administrative",
+    "name": "Mumbai Suburban District",
+    "name:en": "Mumbai Suburban District",
+    "name:kn": "ಮುಂಬೈ ಉಪನಗರ",
+    "name:ko": "뭄바이 도시권",
+    "name:mr": "मुंबई उपनगर जिल्हा",
+    "ref:LGD:district": "483",
+    "type": "boundary",
+    "wikidata": "Q2085374",
+    "wikipedia": "en:Mumbai Suburban district"
+  }
+},
+{
+  "type": "relation",
+  "id": 7965683,
+  "tags": {
+    "admin_level": "5",
+    "boundary": "administrative",
+    "name": "Raigad",
+    "name:mr": "रायगड जिल्हा",
+    "official_name": "Raigad District",
+    "ref:LGD:district": "491",
+    "type": "boundary",
+    "wikidata": "Q2019683",
+    "wikipedia": "en:Raigad district"
+  }
+},
+{
+  "type": "relation",
+  "id": 7965684,
+  "tags": {
+    "admin_level": "5",
+    "boundary": "administrative",
+    "name": "Thane",
+    "name:ar": "تهاني",
+    "name:en": "Thane",
+    "name:hi": "ठाणे",
+    "name:mr": "ठाणे जिल्हा",
+    "name:pa": "ਥਾਣੇ",
+    "official_name": "Thane District",
+    "ref:LGD:district": "497",
+    "type": "boundary",
+    "wikidata": "Q943099",
+    "wikipedia": "en:Thane district"
+  }
+},
+{
+  "type": "relation",
+  "id": 9531818,
+  "tags": {
+    "admin_level": "5",
+    "boundary": "administrative",
+    "name": "Palghar",
+    "name:mr": "पालघर जिल्हा",
+    "name:uk": "Палґгар",
+    "official_name": "Palghar District",
+    "ref:LGD:district": "665",
+    "type": "boundary",
+    "wikidata": "Q18003119",
+    "wikipedia": "en:Palghar district"
+  }
+},
+{
+  "type": "relation",
+  "id": 10350460,
+  "tags": {
+    "admin_level": "6",
+    "boundary": "administrative",
+    "name": "Vasai Subdistrict",
+    "name:en": "Vasai Subdistrict",
+    "name:ks": "وسائی",
+    "name:mr": "वसई तालुका",
+    "name:ur": "وسائی",
+    "ref:LGD:subdistrict": "4164",
+    "type": "boundary",
+    "wikidata": "Q13120964",
+    "wikipedia": "en:Vasai taluka"
+  }
+},
+{
+  "type": "relation",
+  "id": 10351344,
+  "tags": {
+    "admin_level": "6",
+    "boundary": "administrative",
+    "name": "Thane Subdistrict",
+    "name:en": "Thane Subdistrict",
+    "name:mr": "ठाणे तालुका",
+    "ref:LGD:subdistrict": "4165",
+    "type": "boundary",
+    "wikidata": "Q24928111",
+    "wikipedia": "en:Thane taluka"
+  }
+},
+{
+  "type": "relation",
+  "id": 10351345,
+  "tags": {
+    "admin_level": "6",
+    "boundary": "administrative",
+    "name": "Kalyan Subdistrict",
+    "name:en": "Kalyan Subdistrict",
+    "name:mr": "कल्याण तालुका",
+    "ref:LGD:subdistrict": "4168",
+    "type": "boundary",
+    "wikidata": "Q6354875",
+    "wikipedia": "en:Kalyan taluka"
+  }
+},
+{
+  "type": "relation",
+  "id": 10351346,
+  "tags": {
+    "admin_level": "6",
+    "boundary": "administrative",
+    "name": "Ulhasnagar Subdistrict",
+    "name:en": "Ulhasnagar Subdistrict",
+    "name:mr": "उल्हासनगर तालुका",
+    "ref:LGD:subdistrict": "4169",
+    "type": "boundary",
+    "wikidata": "Q13116030",
+    "wikipedia": "en:Ulhasnagar taluka"
+  }
+},
+{
+  "type": "relation",
+  "id": 10351347,
+  "tags": {
+    "admin_level": "6",
+    "alt_name": "Ambarnath",
+    "boundary": "administrative",
+    "name": "Ambernath Subdistrict",
+    "name:en": "Ambernath Subdistrict",
+    "name:mr": "अंबरनाथ तालुका",
+    "ref:LGD:subdistrict": "4170",
+    "type": "boundary",
+    "wikidata": "Q19803832",
+    "wikipedia": "en:Ambarnath taluka"
+  }
+},
+{
+  "type": "relation",
+  "id": 10351350,
+  "tags": {
+    "admin_level": "6",
+    "boundary": "administrative",
+    "name": "Bhiwandi Subdistrict",
+    "name:en": "Bhiwandi Subdistrict",
+    "name:mr": "भिवंडी तालुका",
+    "ref:LGD:subdistrict": "4166",
+    "type": "boundary",
+    "wikidata": "Q17375236",
+    "wikipedia": "en:Bhiwandi taluka"
+  }
+},
+{
+  "type": "relation",
+  "id": 10353549,
+  "tags": {
+    "admin_level": "6",
+    "boundary": "administrative",
+    "name": "Uran Subdistrict",
+    "name:en": "Uran Subdistrict",
+    "name:mr": "उरण तालुका",
+    "ref:LGD:subdistrict": "4172",
+    "type": "boundary",
+    "wikidata": "Q19805032",
+    "wikipedia": "en:Uran taluka"
+  }
+},
+{
+  "type": "relation",
+  "id": 10353550,
+  "tags": {
+    "admin_level": "6",
+    "boundary": "administrative",
+    "name": "Khalapur Taluka",
+    "name:mr": "खालापूर तालुका",
+    "ref:LGD:subdistrict": "4175",
+    "type": "boundary",
+    "wikidata": "Q13116763",
+    "wikipedia": "en:Khalapur taluka"
+  }
+},
+{
+  "type": "relation",
+  "id": 10353552,
+  "tags": {
+    "admin_level": "6",
+    "boundary": "administrative",
+    "name": "Panvel Subdistrict",
+    "name:en": "Panvel Subdistrict",
+    "name:mr": "पनवेल तालुका",
+    "ref:LGD:subdistrict": "4173",
+    "type": "boundary",
+    "wikidata": "Q19808729",
+    "wikipedia": "en:Panvel taluka"
+  }
+},
+{
+  "type": "relation",
+  "id": 13180880,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Navi Mumbai",
+    "type": "boundary",
+    "wikidata": "Q61445"
+  }
+},
+{
+  "type": "relation",
+  "id": 13182526,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Panvel",
+    "name:hi": "पनवेल",
+    "name:mr": "पनवेल",
+    "type": "boundary",
+    "wikidata": "Q297511",
+    "wikipedia": "en:Panvel"
+  }
+},
+{
+  "type": "relation",
+  "id": 13184109,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "local_authority:IN": "municipal_corporation",
+    "name": "Bhiwandi - Nizampur",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 13184373,
+  "tags": {
+    "admin_level": "8",
+    "alt_name": "Ambarnath",
+    "boundary": "administrative",
+    "local_authority:IN": "municipal_corporation",
+    "name": "Ambernath",
+    "type": "boundary",
+    "wikidata": "Q584008",
+    "wikipedia": "en:Ambarnath"
+  }
+},
+{
+  "type": "relation",
+  "id": 13184432,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "name": "Ulhasnagar",
+    "type": "boundary",
+    "wikidata": "Q460222",
+    "wikipedia": "en:Ulhasnagar"
+  }
+},
+{
+  "type": "relation",
+  "id": 13184538,
+  "tags": {
+    "admin_level": "8",
+    "boundary": "administrative",
+    "local_authority:IN": "municipal_corporation",
+    "name": "Kalyan-Dombivli",
+    "type": "boundary",
+    "wikidata": "Q581999",
+    "wikipedia": "en:Kalyan-Dombivli"
+  }
+},
+{
+  "type": "relation",
+  "id": 13851673,
+  "tags": {
+    "name": "Salsette Island",
+    "name:de": "Salsette",
+    "name:en": "Salsette Island",
+    "name:es": "Salsete",
+    "name:fr": "Salsette",
+    "name:hr": "Salsette",
+    "name:mr": "सालशेत",
+    "name:ru": "Сальсетт",
+    "place": "island",
+    "type": "multipolygon",
+    "wikidata": "Q117196"
+  }
+},
+{
+  "type": "relation",
+  "id": 20676964,
+  "tags": {
+    "name": "Kapurbawadi",
+    "name:en": "Kapurbavadi",
+    "place": "neighbourhood",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 21234834,
+  "tags": {
+    "name": "Kalyan",
+    "name:mr": "कल्याण",
+    "place": "suburb",
+    "type": "multipolygon",
+    "wikidata": "Q366754",
+    "wikimedia_commons": "Category:Kalyan",
+    "wikipedia": "en:Kalyan"
+  }
+}
+
+  ]
+}

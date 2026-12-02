@@ -1,0 +1,1 @@
+{"type":"Topology","arcs":[[[99999,99999],[-81249,-99999],[-18750,92856],[99999,7143]]],"transform":{"scale":[1.600016000160536e-7,1.400014000139936e-7],"translate":[115.815,10.721]},"objects":{"PGA":{"type":"GeometryCollection","geometries":[{"arcs":[[0]],"type":"Polygon","properties":{"fid":"PGA+00?","name":"Spratly Islands"}}]}}}

@@ -1,0 +1,3490 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-01T11:53:19Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 480053982,
+  "lat": 19.0525298,
+  "lon": 73.0735111,
+  "tags": {
+    "name": "Kharghar",
+    "name:en": "Kharghar",
+    "name:gu": "ખારઘર",
+    "name:hi": "खारघर",
+    "name:mr": "खारघर",
+    "place": "suburb",
+    "population": "80612",
+    "population:date": "2011-03-11",
+    "wikidata": "Q2722343",
+    "wikipedia": "en:Kharghar"
+  }
+},
+{
+  "type": "node",
+  "id": 696848190,
+  "lat": 19.0358309,
+  "lon": 73.1034796,
+  "tags": {
+    "name": "Kalamboli",
+    "place": "suburb",
+    "postal_code": "410218",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 968909519,
+  "lat": 19.0614859,
+  "lon": 73.1161392,
+  "tags": {
+    "name": "MIDC Taloja",
+    "place": "suburb",
+    "postal_code": "410208",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 1219036918,
+  "lat": 18.9959149,
+  "lon": 73.1181216,
+  "tags": {
+    "addr:city": "New Panvel",
+    "addr:district": "Navi Mumbai",
+    "addr:housenumber": "Plot No. 16, Sector 19",
+    "addr:postcode": "410206",
+    "addr:street": "New Panvel Flyover",
+    "air_conditioning": "no",
+    "amenity": "place_of_worship",
+    "denomination": "syro-malabar_catholic",
+    "name": "St George Forane (Syro Malabar) Catholic Church, New Panvel",
+    "religion": "christian"
+  }
+},
+{
+  "type": "node",
+  "id": 1261803303,
+  "lat": 18.9960773,
+  "lon": 73.1189690,
+  "tags": {
+    "amenity": "fire_station",
+    "name": "New Panvel Fire Brigade"
+  }
+},
+{
+  "type": "node",
+  "id": 1288893658,
+  "lat": 18.9993761,
+  "lon": 73.1239899,
+  "tags": {
+    "name": "New Panvel",
+    "place": "suburb",
+    "postal_code": "410206",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 1288925266,
+  "lat": 19.0697229,
+  "lon": 73.0883299,
+  "tags": {
+    "name": "Taloja Village",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 1552873467,
+  "lat": 19.0343478,
+  "lon": 73.0646015,
+  "tags": {
+    "amenity": "taxi",
+    "name": "Kharghar Taxi Stand",
+    "source": "Local Observation"
+  }
+},
+{
+  "type": "node",
+  "id": 1552912485,
+  "lat": 19.0324159,
+  "lon": 73.0645929,
+  "tags": {
+    "addr:city": "Kharghar",
+    "addr:postcode": "410210",
+    "amenity": "post_office",
+    "name": "Kharghar Post Office",
+    "operator": "Indian Government"
+  }
+},
+{
+  "type": "node",
+  "id": 1552912559,
+  "lat": 19.0293937,
+  "lon": 73.0652329,
+  "tags": {
+    "name": "More Supermarket - Kharghar",
+    "shop": "supermarket"
+  }
+},
+{
+  "type": "node",
+  "id": 1650223806,
+  "lat": 19.0452594,
+  "lon": 73.0712178,
+  "tags": {
+    "name": "Kharghar Village",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 2945833981,
+  "lat": 19.0400584,
+  "lon": 73.0768598,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "local_ref": "44, 53",
+    "name": "Gharkul, Sector 15, Kharghar",
+    "public_transport": "platform",
+    "source": "Survey"
+  }
+},
+{
+  "type": "node",
+  "id": 5437017075,
+  "lat": 18.9719760,
+  "lon": 73.0351013,
+  "tags": {
+    "junction": "yes",
+    "name": "Ulwe Naka"
+  }
+},
+{
+  "type": "node",
+  "id": 5453347548,
+  "lat": 18.9707794,
+  "lon": 73.0215336,
+  "tags": {
+    "name": "Ulwe",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5501092823,
+  "lat": 19.0432267,
+  "lon": 73.0743386,
+  "tags": {
+    "name": "Kharghar Village",
+    "name:mr": "खारघर गाव",
+    "network": "Navi Mumbai Metro",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5613484216,
+  "lat": 19.0373567,
+  "lon": 73.0783748,
+  "tags": {
+    "barrier": "toll_booth",
+    "name": "Kharghar Toll Booth"
+  }
+},
+{
+  "type": "node",
+  "id": 5613484531,
+  "lat": 19.0298192,
+  "lon": 73.0898584,
+  "tags": {
+    "barrier": "toll_booth",
+    "name": "Kharghar Toll Booth"
+  }
+},
+{
+  "type": "node",
+  "id": 5936230491,
+  "lat": 19.0344708,
+  "lon": 73.1149672,
+  "tags": {
+    "internet_access": "no",
+    "name": "Kalamboli",
+    "network": "IR",
+    "operator": "CR",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "KLMC",
+    "train": "yes",
+    "wikidata": "Q15232881",
+    "wikipedia": "en:Kalamboli railway station"
+  }
+},
+{
+  "type": "node",
+  "id": 6893280463,
+  "lat": 19.0082376,
+  "lon": 73.1083703,
+  "tags": {
+    "addr:city": "Raigad",
+    "addr:district": "RAIGAD",
+    "addr:full": "Plot No. 8, Sect.1, Khanda Colony, Mumbai Pune Road, New Panvel (W)",
+    "addr:postcode": "410206",
+    "addr:state": "Maharashtra",
+    "amenity": "blood_bank",
+    "contact:mobile": "9870211554",
+    "contact:phone": "02227459322; 02232092960",
+    "email": "rotarybloodbank.newpanvel@gmail.com",
+    "name": "Rotary Club New Panvel charitable Trust Late Dr. B.V. Limaye Blood Bank",
+    "opening_hours": "24/7",
+    "operator:type": "ngo",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 7555912827,
+  "lat": 18.8813327,
+  "lon": 72.9647315,
+  "tags": {
+    "name": "Dronagiri",
+    "operator": "CR",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "DRNGR",
+    "train": "yes",
+    "wikidata": "Q29026150"
+  }
+},
+{
+  "type": "node",
+  "id": 7663521072,
+  "lat": 19.0146468,
+  "lon": 73.0996697,
+  "tags": {
+    "addr:district": "Raigad",
+    "addr:full": "1st Floor, Anchit Homes, Plot no.77, Sector 22, Kamothe, Navi Mumbai",
+    "addr:postcode": "410209",
+    "addr:state": "Maharastra",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "healthcare:speciality": "general",
+    "name": "Chirayu Hospital;hospital kamothe",
+    "opening_hours": "10:00-22:00",
+    "operator": "dr. rohit",
+    "operator:type": "private",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7663521089,
+  "lat": 19.0176554,
+  "lon": 73.0873383,
+  "tags": {
+    "addr:district": "Raigad",
+    "addr:full": "Near Banyan Tree, Manas Complex Road, Sector 12, Kamothe, Panvel, Navi Mumbai",
+    "addr:postcode": "410206",
+    "addr:state": "Maharastra",
+    "amenity": "hospital",
+    "name": "Kamothe Criticare Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7818064487,
+  "lat": 19.0259852,
+  "lon": 73.0592009,
+  "tags": {
+    "name": "Kharghar",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "ref": "1",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7818064488,
+  "lat": 19.0258882,
+  "lon": 73.0592743,
+  "tags": {
+    "name": "Kharghar",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "ref": "2",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9530812385,
+  "lat": 19.0375761,
+  "lon": 73.0785404,
+  "tags": {
+    "barrier": "toll_booth",
+    "name": "Kharghar Toll Booth"
+  }
+},
+{
+  "type": "node",
+  "id": 9867448009,
+  "lat": 18.9722637,
+  "lon": 73.0344667,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Ulwe Node",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 9867448010,
+  "lat": 18.9719118,
+  "lon": 73.0345367,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Ulwe Node",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 9897213432,
+  "lat": 19.0264976,
+  "lon": 73.0589510,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Kharghar Railway Station",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10717919874,
+  "lat": 19.0329535,
+  "lon": 73.0537143,
+  "tags": {
+    "height": "100",
+    "intermittent": "yes",
+    "name": "Kharghar Waterfalls",
+    "name:mr": "खारघर वाटरफॉल्स",
+    "waterway": "waterfall",
+    "width": "5"
+  }
+},
+{
+  "type": "node",
+  "id": 10729476371,
+  "lat": 19.0701840,
+  "lon": 73.0672787,
+  "tags": {
+    "access": "yes",
+    "door": "no",
+    "ele": "250",
+    "fee": "no",
+    "highway": "trailhead",
+    "name": "Kharghar Hill Viewpoint Trail",
+    "operator": "NMMC"
+  }
+},
+{
+  "type": "node",
+  "id": 10729476534,
+  "lat": 19.0764958,
+  "lon": 73.0621445,
+  "tags": {
+    "name": "Kharghar View Point",
+    "tourism": "viewpoint"
+  }
+},
+{
+  "type": "node",
+  "id": 10729476633,
+  "lat": 19.0886377,
+  "lon": 73.0609210,
+  "tags": {
+    "access": "yes",
+    "capacity:persons": "200",
+    "capacity:tents": "30",
+    "caravans": "no",
+    "fee": "no",
+    "name": "Kharghar Hills Camping Site",
+    "operator": "NMMC",
+    "static_caravans": "no",
+    "tents": "yes",
+    "tourism": "camp_site"
+  }
+},
+{
+  "type": "node",
+  "id": 10837083772,
+  "lat": 19.0754826,
+  "lon": 73.0921912,
+  "tags": {
+    "name": "Taloja",
+    "place": "suburb",
+    "postal_code": "410208",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month",
+    "wikidata": "Q2719132",
+    "wikipedia": "en:Taloje Panchnad"
+  }
+},
+{
+  "type": "node",
+  "id": 10837083874,
+  "lat": 19.0797006,
+  "lon": 73.0929208,
+  "tags": {
+    "name": "Taloja Phase-I",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 10837083875,
+  "lat": 19.0714672,
+  "lon": 73.1006670,
+  "tags": {
+    "name": "Taloja Phase-II",
+    "place": "neighbourhood"
+  }
+},
+{
+  "type": "node",
+  "id": 11612789144,
+  "lat": 18.8812665,
+  "lon": 72.9646789,
+  "tags": {
+    "name": "Dronagiri",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "ref": "DRNGR",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11612789145,
+  "lat": 18.8813769,
+  "lon": 72.9645985,
+  "tags": {
+    "name": "Dronagiri",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "ref": "DRNGR",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11647432851,
+  "lat": 19.0512484,
+  "lon": 73.0446834,
+  "tags": {
+    "height": "80",
+    "man_made": "tower",
+    "name": "Kharghar Hills Viewing Platform",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive"
+  }
+},
+{
+  "type": "node",
+  "id": 12189351682,
+  "lat": 19.0258415,
+  "lon": 73.0593001,
+  "tags": {
+    "addr:city": "Navi Mumbai",
+    "addr:postcode": "410210",
+    "addr:street": "Kharghar Station Road",
+    "internet_access": "yes",
+    "name": "Kharghar",
+    "network": "Indian Railways",
+    "operator": "Central Railway",
+    "platforms": "4",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "KHAG",
+    "train": "yes",
+    "wheelchair": "limited",
+    "wikidata": "Q6400640",
+    "wikipedia": "en:Kharghar railway station"
+  }
+},
+{
+  "type": "node",
+  "id": 13247569640,
+  "lat": 19.0352636,
+  "lon": 73.1145528,
+  "tags": {
+    "name": "Kalamboli",
+    "network": "IR",
+    "operator": "CR",
+    "public_transport": "stop_position",
+    "ref": "KLMC",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13247569641,
+  "lat": 19.0788033,
+  "lon": 73.0882470,
+  "tags": {
+    "name": "Taloja Panchand",
+    "network": "IR",
+    "operator": "CR",
+    "public_transport": "stop_position",
+    "ref": "TPND",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13251988709,
+  "lat": 19.0352633,
+  "lon": 73.1145139,
+  "tags": {
+    "name": "Kalamboli",
+    "network": "IR",
+    "operator": "CR",
+    "public_transport": "stop_position",
+    "ref": "KLMC",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13251988711,
+  "lat": 19.0787836,
+  "lon": 73.0881820,
+  "tags": {
+    "name": "Taloja Panchand",
+    "network": "IR",
+    "operator": "CR",
+    "public_transport": "stop_position",
+    "ref": "TPND",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13430487333,
+  "lat": 19.0206418,
+  "lon": 73.1022589,
+  "tags": {
+    "bus": "yes",
+    "name": "Kalamboli",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13481185298,
+  "lat": 18.8732085,
+  "lon": 72.9611677,
+  "tags": {
+    "amenity": "place_of_worship",
+    "denomination": "pentecostal",
+    "name": "MFC Church Dronagiri",
+    "religion": "christian",
+    "service_times": "Sunday 9:30 - 12:30"
+  }
+},
+{
+  "type": "node",
+  "id": 13521064766,
+  "lat": 19.0449173,
+  "lon": 73.0755403,
+  "tags": {
+    "denomination": "hindu",
+    "landuse": "cemetery",
+    "name": "Cidco Hindu Cemetery Kharghar",
+    "religion": "hindu"
+  }
+},
+{
+  "type": "way",
+  "id": 53579521,
+  "center": {
+    "lat": 18.9948842,
+    "lon": 73.1152119
+  },
+  "tags": {
+    "embankment": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "name": "New Panvel Flyover",
+    "oneway": "yes",
+    "ref": "SH54",
+    "source": "Yahoo hires;GPS"
+  }
+},
+{
+  "type": "way",
+  "id": 53579523,
+  "center": {
+    "lat": 18.9954348,
+    "lon": 73.1166896
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "name": "New Panvel Flyover",
+    "oneway": "yes",
+    "ref": "SH54",
+    "source": "Yahoo hires;GPS"
+  }
+},
+{
+  "type": "way",
+  "id": 53760088,
+  "center": {
+    "lat": 19.0180843,
+    "lon": 73.1064547
+  },
+  "tags": {
+    "highway": "trunk",
+    "junction": "roundabout",
+    "lanes": "5",
+    "motor_vehicle": "yes",
+    "name": "Kalamboli Circle",
+    "oneway": "yes",
+    "ref": "NH548",
+    "source": "GPS",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 53856879,
+  "center": {
+    "lat": 19.0391162,
+    "lon": 73.0951369
+  },
+  "tags": {
+    "alt_name": "Roadpali Road",
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Kalamboli Link Road",
+    "oneway": "yes",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 53857341,
+  "center": {
+    "lat": 19.0330652,
+    "lon": 73.0857250
+  },
+  "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Kalamboli Link Road",
+    "oneway": "yes",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 54181133,
+  "center": {
+    "lat": 19.1059550,
+    "lon": 73.1269908
+  },
+  "tags": {
+    "highway": "secondary",
+    "name": "Taloja Bypass",
+    "source": "Yahoo"
+  }
+},
+{
+  "type": "way",
+  "id": 55451023,
+  "center": {
+    "lat": 19.0262044,
+    "lon": 73.1033468
+  },
+  "tags": {
+    "alt_name": "Kalamboli Road",
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Kalamboli Marg",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 60216781,
+  "center": {
+    "lat": 19.1334177,
+    "lon": 73.1227411
+  },
+  "tags": {
+    "highway": "secondary",
+    "name": "Taloja Bypass",
+    "source": "Yahoo"
+  }
+},
+{
+  "type": "way",
+  "id": 83276622,
+  "center": {
+    "lat": 19.0344407,
+    "lon": 73.0691353
+  },
+  "tags": {
+    "highway": "motorway",
+    "lanes": "3",
+    "maxspeed": "80",
+    "maxspeed:type": "sign",
+    "name": "Kharghar Flyover",
+    "name:hi": "खारघर फ्लाईओवर",
+    "name:mr": "खारघर उड्डाणपूल",
+    "oneway": "yes",
+    "ref": "SPH"
+  }
+},
+{
+  "type": "way",
+  "id": 83276625,
+  "center": {
+    "lat": 19.0301895,
+    "lon": 73.0632030
+  },
+  "tags": {
+    "highway": "motorway",
+    "lanes": "3",
+    "maxspeed": "80",
+    "maxspeed:type": "sign",
+    "name": "Kharghar Flyover",
+    "name:hi": "खारघर फ्लाईओवर",
+    "name:mr": "खारघर उड्डाणपूल",
+    "oneway": "yes",
+    "ref": "SPH"
+  }
+},
+{
+  "type": "way",
+  "id": 83276626,
+  "center": {
+    "lat": 19.0734787,
+    "lon": 73.1234817
+  },
+  "tags": {
+    "landuse": "industrial",
+    "name": "Maharashtra Industrial Development Centre - MIDC Taloja"
+  }
+},
+{
+  "type": "way",
+  "id": 83276648,
+  "center": {
+    "lat": 19.0336333,
+    "lon": 73.0681821
+  },
+  "tags": {
+    "alt_name": "Sion Panvel Highway",
+    "embankment": "yes",
+    "highway": "motorway",
+    "lanes": "3",
+    "maxspeed": "80",
+    "maxspeed:type": "sign",
+    "name": "Kharghar Flyover",
+    "name:hi": "खारघर फ्लाईओवर",
+    "name:mr": "खारघर उड्डाणपूल",
+    "oneway": "yes",
+    "ref": "SPH"
+  }
+},
+{
+  "type": "way",
+  "id": 83276664,
+  "center": {
+    "lat": 19.0309170,
+    "lon": 73.0640216
+  },
+  "tags": {
+    "alt_name": "Sion Panvel Highway",
+    "embankment": "yes",
+    "highway": "motorway",
+    "lanes": "3",
+    "maxspeed": "80",
+    "maxspeed:type": "sign",
+    "name": "Kharghar Flyover",
+    "name:hi": "खारघर फ्लाईओवर",
+    "name:mr": "खारघर उड्डाणपूल",
+    "oneway": "yes",
+    "ref": "SPH"
+  }
+},
+{
+  "type": "way",
+  "id": 93059036,
+  "center": {
+    "lat": 19.0227794,
+    "lon": 73.1106665
+  },
+  "tags": {
+    "addr:city": "Navi Mumbai",
+    "addr:street": "Steel Market Road",
+    "landuse": "industrial",
+    "name": "Central Warehousing Corporation - Kalamboli"
+  }
+},
+{
+  "type": "way",
+  "id": 119304805,
+  "center": {
+    "lat": 19.0382451,
+    "lon": 73.0708514
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Ryan International School - Kharghar"
+  }
+},
+{
+  "type": "way",
+  "id": 152184031,
+  "center": {
+    "lat": 19.0395603,
+    "lon": 73.0617238
+  },
+  "tags": {
+    "name": "Kharghar Substation",
+    "power": "substation",
+    "voltage": "400000;220000"
+  }
+},
+{
+  "type": "way",
+  "id": 209194351,
+  "center": {
+    "lat": 19.0691109,
+    "lon": 73.1241709
+  },
+  "tags": {
+    "fax": "+91 22 2741 2430",
+    "man_made": "works",
+    "name": "Hindalco Industries Ltd. Taloja Works",
+    "phone": "+91 22 6626 2237",
+    "website": "www.hindalco.com"
+  }
+},
+{
+  "type": "way",
+  "id": 215429580,
+  "center": {
+    "lat": 19.0920507,
+    "lon": 73.1025791
+  },
+  "tags": {
+    "highway": "tertiary",
+    "name": "Taloja Majkur Road"
+  }
+},
+{
+  "type": "way",
+  "id": 222181951,
+  "center": {
+    "lat": 18.9826403,
+    "lon": 73.1624266
+  },
+  "tags": {
+    "cables": "6",
+    "name": "100 KV Kalwa _Khopoli old line (Liloed at Taloja)",
+    "power": "line",
+    "voltage": "100000"
+  }
+},
+{
+  "type": "way",
+  "id": 222181957,
+  "center": {
+    "lat": 19.0637934,
+    "lon": 73.2236456
+  },
+  "tags": {
+    "cables": "6",
+    "circuits": "2",
+    "frequency": "50",
+    "name": "Talegaon Kharghar-kalwa 400 KV line_DCDC",
+    "power": "line",
+    "voltage": "400000"
+  }
+},
+{
+  "type": "way",
+  "id": 222181985,
+  "center": {
+    "lat": 19.1720781,
+    "lon": 73.0954220
+  },
+  "tags": {
+    "cables": "6",
+    "name": "100 KV Pal to Dombivali_kalwa Taloja",
+    "power": "line",
+    "voltage": "100000"
+  }
+},
+{
+  "type": "way",
+  "id": 222182060,
+  "center": {
+    "lat": 19.0322482,
+    "lon": 73.0590964
+  },
+  "tags": {
+    "cables": "12",
+    "name": "220 KV Uran Kharghar DCDCon MC",
+    "power": "line",
+    "voltage": "220000"
+  }
+},
+{
+  "type": "way",
+  "id": 222182102,
+  "center": {
+    "lat": 19.0907913,
+    "lon": 73.0681139
+  },
+  "tags": {
+    "cables": "6",
+    "circuits": "2",
+    "frequency": "50",
+    "name": "220 KV Kalwa Taloja DCDC",
+    "power": "line",
+    "voltage": "220000"
+  }
+},
+{
+  "type": "way",
+  "id": 235955312,
+  "center": {
+    "lat": 19.0712234,
+    "lon": 73.0748089
+  },
+  "tags": {
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "name": "Taloja Jail Road",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 235955315,
+  "center": {
+    "lat": 19.0546192,
+    "lon": 73.0605763
+  },
+  "tags": {
+    "leisure": "golf_course",
+    "name": "Kharghar Valley Golf Course"
+  }
+},
+{
+  "type": "way",
+  "id": 315440436,
+  "center": {
+    "lat": 19.0223501,
+    "lon": 73.0911277
+  },
+  "tags": {
+    "addr:city": "kamothe, navi mumbai",
+    "addr:housenumber": "sec 36",
+    "amenity": "police",
+    "name": "kamothe police station",
+    "opening_hours": "24/7"
+  }
+},
+{
+  "type": "way",
+  "id": 328722082,
+  "center": {
+    "lat": 19.0263158,
+    "lon": 73.1035595
+  },
+  "tags": {
+    "alt_name": "Kalamboli Road",
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Kalamboli Marg",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 340141186,
+  "center": {
+    "lat": 19.0311870,
+    "lon": 73.0652625
+  },
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Kharghar Station Road",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 340141190,
+  "center": {
+    "lat": 19.0267591,
+    "lon": 73.0580060
+  },
+  "tags": {
+    "highway": "tertiary",
+    "layer": "-1",
+    "name": "Kharghar Underpass",
+    "oneway": "yes",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 340141219,
+  "center": {
+    "lat": 19.0270060,
+    "lon": 73.0591831
+  },
+  "tags": {
+    "highway": "tertiary",
+    "name": "Kharghar Station Road",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 341233799,
+  "center": {
+    "lat": 19.0711576,
+    "lon": 73.0710467
+  },
+  "tags": {
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "name": "Taloja Jail Road",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 341997471,
+  "center": {
+    "lat": 19.0339662,
+    "lon": 73.0648770
+  },
+  "tags": {
+    "highway": "tertiary",
+    "name": "Kharghar Police Station Road"
+  }
+},
+{
+  "type": "way",
+  "id": 353406624,
+  "center": {
+    "lat": 19.0613376,
+    "lon": 73.0641830
+  },
+  "tags": {
+    "amenity": "place_of_worship",
+    "building": "yes",
+    "name": "Kharghar Gurdwara",
+    "religion": "sikh"
+  }
+},
+{
+  "type": "way",
+  "id": 353758946,
+  "center": {
+    "lat": 19.0388449,
+    "lon": 73.0635245
+  },
+  "tags": {
+    "amenity": "fire_station",
+    "building": "yes",
+    "name": "Kharghar Fire Station"
+  }
+},
+{
+  "type": "way",
+  "id": 361269349,
+  "center": {
+    "lat": 19.0338279,
+    "lon": 73.0862018
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Kalamboli Link Road",
+    "oneway": "yes",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 361269350,
+  "center": {
+    "lat": 19.0337887,
+    "lon": 73.0862780
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Kalamboli Link Road",
+    "oneway": "yes",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 361269351,
+  "center": {
+    "lat": 19.0391797,
+    "lon": 73.0950829
+  },
+  "tags": {
+    "alt_name": "Roadpali Road",
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Kalamboli Link Road",
+    "oneway": "yes",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 361269352,
+  "center": {
+    "lat": 19.0330215,
+    "lon": 73.0858025
+  },
+  "tags": {
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Kalamboli Link Road",
+    "oneway": "yes",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 361289555,
+  "center": {
+    "lat": 19.0224009,
+    "lon": 73.1000992
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "lanes": "3",
+    "layer": "1",
+    "maxspeed": "80",
+    "motor_vehicle": "yes",
+    "name": "Kalamboli Flyover",
+    "oneway": "yes",
+    "ref": "SPH"
+  }
+},
+{
+  "type": "way",
+  "id": 361289558,
+  "center": {
+    "lat": 19.0266833,
+    "lon": 73.0940633
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "lanes": "3",
+    "layer": "1",
+    "maxspeed": "80",
+    "motor_vehicle": "yes",
+    "name": "Kamothe Flyover",
+    "oneway": "yes",
+    "ref": "SPH"
+  }
+},
+{
+  "type": "way",
+  "id": 361289559,
+  "center": {
+    "lat": 19.0224870,
+    "lon": 73.1001680
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "lanes": "3",
+    "layer": "1",
+    "maxspeed": "80",
+    "motor_vehicle": "yes",
+    "name": "Kalamboli Flyover",
+    "oneway": "yes",
+    "ref": "SPH"
+  }
+},
+{
+  "type": "way",
+  "id": 361289562,
+  "center": {
+    "lat": 19.0267708,
+    "lon": 73.0941332
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "motorway",
+    "lanes": "3",
+    "layer": "1",
+    "maxspeed": "80",
+    "motor_vehicle": "yes",
+    "name": "Kamothe Flyover",
+    "oneway": "yes",
+    "ref": "SPH"
+  }
+},
+{
+  "type": "way",
+  "id": 361591001,
+  "center": {
+    "lat": 19.0350703,
+    "lon": 73.0710591
+  },
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Kharghar Station Road",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 372549660,
+  "center": {
+    "lat": 19.0308506,
+    "lon": 73.0615198
+  },
+  "tags": {
+    "bicycle": "no",
+    "bridge": "yes",
+    "highway": "footway",
+    "horse": "no",
+    "layer": "1",
+    "lit": "yes",
+    "name": "Kharghar Station Skywalk",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 372550149,
+  "center": {
+    "lat": 19.0332679,
+    "lon": 73.0652604
+  },
+  "tags": {
+    "bicycle": "no",
+    "bridge": "yes",
+    "highway": "footway",
+    "horse": "no",
+    "layer": "1",
+    "lit": "yes",
+    "name": "Kharghar Station Skywalk",
+    "surface": "paved"
+  }
+},
+{
+  "type": "way",
+  "id": 372550150,
+  "center": {
+    "lat": 19.0347632,
+    "lon": 73.0639011
+  },
+  "tags": {
+    "bicycle": "no",
+    "bridge": "yes",
+    "highway": "footway",
+    "horse": "no",
+    "layer": "1",
+    "lit": "yes",
+    "name": "Kharghar Station Skywalk",
+    "surface": "paved"
+  }
+},
+{
+  "type": "way",
+  "id": 372558787,
+  "center": {
+    "lat": 19.0345690,
+    "lon": 73.0681273
+  },
+  "tags": {
+    "addr:city": "Kharghar",
+    "addr:postcode": "410210",
+    "addr:street": "Sector 7",
+    "amenity": "police",
+    "building": "yes",
+    "name": "Kharghar Police Station"
+  }
+},
+{
+  "type": "way",
+  "id": 372606474,
+  "center": {
+    "lat": 19.0260062,
+    "lon": 73.1050930
+  },
+  "tags": {
+    "addr:city": "Kalamboli",
+    "amenity": "fire_station",
+    "building": "yes",
+    "name": "Kalamboli Fire Station"
+  }
+},
+{
+  "type": "way",
+  "id": 372803747,
+  "center": {
+    "lat": 19.0445673,
+    "lon": 73.0714807
+  },
+  "tags": {
+    "addr:city": "Kharghar",
+    "addr:district": "Raigad",
+    "addr:postcode": "410210",
+    "building": "yes",
+    "name": "Panvel Muni Corp. Ward A Office (Kharghar Gram Panchayat)",
+    "office": "government",
+    "opening_hours": "Mo-Fr 10:00-17:00"
+  }
+},
+{
+  "type": "way",
+  "id": 377312956,
+  "center": {
+    "lat": 18.9383524,
+    "lon": 73.0313398
+  },
+  "tags": {
+    "cables": "12",
+    "name": "220 KV Uran_Kharghar MC line",
+    "power": "line",
+    "voltage": "220000"
+  }
+},
+{
+  "type": "way",
+  "id": 455547086,
+  "center": {
+    "lat": 18.9913905,
+    "lon": 73.0646339
+  },
+  "tags": {
+    "addr:city": "Navi Mumbai",
+    "addr:street": "Amra Marg",
+    "aeroway": "aerodrome",
+    "full_name": "Dinkar Balu Patil Navi Mumbai International Airport",
+    "iata": "NMI",
+    "icao": "VANM",
+    "name": "Navi Mumbai International Airport",
+    "name:ar": "مطار نافي مومباي الدولي",
+    "name:en": "Navi Mumbai International Airport",
+    "name:fa": "فرودگاه بین‌المللی ممبئی نو",
+    "name:hi": "नवी मुंबई अंतर्राष्ट्रीय हवाई अड्डा",
+    "name:mr": "नवी मुंबई अंतरराष्ट्रीय विमानतळ",
+    "name:ru": "Международный аэропорт Новый Мумбаи",
+    "official_name": "D. B. Patil International Airport",
+    "opening_date": "2025-10-08",
+    "wikidata": "Q3015728",
+    "wikipedia": "en:Navi Mumbai International Airport"
+  }
+},
+{
+  "type": "way",
+  "id": 470153338,
+  "center": {
+    "lat": 19.0167219,
+    "lon": 73.0935483
+  },
+  "tags": {
+    "intermittent": "no",
+    "name": "Kamothe Lake",
+    "natural": "water",
+    "salt": "no",
+    "tidal": "no",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 491633156,
+  "center": {
+    "lat": 18.9912337,
+    "lon": 73.1232033
+  },
+  "tags": {
+    "amenity": "motorcycle_parking",
+    "capacity": "300",
+    "covered": "no",
+    "name": "New Panvel Station Parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 561979625,
+  "center": {
+    "lat": 18.9760645,
+    "lon": 73.0278428
+  },
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "3",
+    "lit": "yes",
+    "name": "Ulwe Main Road",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 561979626,
+  "center": {
+    "lat": 18.9769213,
+    "lon": 73.0371722
+  },
+  "tags": {
+    "alt_name": "Amra Marg",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "highway": "trunk",
+    "lanes": "4",
+    "maxspeed": "60",
+    "name": "Ulwe Flyover",
+    "oneway": "yes",
+    "ref": "NH348A;MSH104",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 562395722,
+  "center": {
+    "lat": 19.0257729,
+    "lon": 73.0591845
+  },
+  "tags": {
+    "addr:city": "Navi Mumbai",
+    "addr:postcode": "410210",
+    "addr:street": "Kharghar Station Road",
+    "building": "parking",
+    "internet_access": "yes",
+    "layer": "1",
+    "level": "1",
+    "name": "Kharghar",
+    "operator": "CR",
+    "platforms": "4",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "KHAG",
+    "train": "yes",
+    "wheelchair": "limited",
+    "wikidata": "Q6400640",
+    "wikipedia": "en:Kharghar railway station"
+  }
+},
+{
+  "type": "way",
+  "id": 562669346,
+  "center": {
+    "lat": 18.9756413,
+    "lon": 73.0288901
+  },
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "3",
+    "lit": "yes",
+    "name": "Ulwe Main Road",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 584419885,
+  "center": {
+    "lat": 19.0444265,
+    "lon": 73.0742082
+  },
+  "tags": {
+    "amenity": "college",
+    "education": "college",
+    "name": "Tilak Institute of Pharmacutical Research- Kharghar"
+  }
+},
+{
+  "type": "way",
+  "id": 587687490,
+  "center": {
+    "lat": 19.0374202,
+    "lon": 73.0784323
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Kharghar Toll Booth"
+  }
+},
+{
+  "type": "way",
+  "id": 587687493,
+  "center": {
+    "lat": 19.0298205,
+    "lon": 73.0898588
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Kharghar Toll Booth"
+  }
+},
+{
+  "type": "way",
+  "id": 588069908,
+  "center": {
+    "lat": 19.0267486,
+    "lon": 73.0573990
+  },
+  "tags": {
+    "handrail": "yes",
+    "highway": "steps",
+    "layer": "1",
+    "lit": "yes",
+    "name": "Kharghar Station Skywalk",
+    "surface": "paved"
+  }
+},
+{
+  "type": "way",
+  "id": 591562990,
+  "center": {
+    "lat": 19.0786631,
+    "lon": 73.0681615
+  },
+  "tags": {
+    "amenity": "prison",
+    "barrier": "fence",
+    "check_date": "2025-05-08",
+    "name": "Taloja Jail"
+  }
+},
+{
+  "type": "way",
+  "id": 591562996,
+  "center": {
+    "lat": 19.0681251,
+    "lon": 73.1004849
+  },
+  "tags": {
+    "highway": "tertiary",
+    "name": "Taloja Phase 2 road",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 591564614,
+  "center": {
+    "lat": 19.0271662,
+    "lon": 73.0590221
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "footway",
+    "horse": "no",
+    "layer": "1",
+    "lit": "yes",
+    "name": "Kharghar Station Skywalk",
+    "surface": "paved"
+  }
+},
+{
+  "type": "way",
+  "id": 602887007,
+  "center": {
+    "lat": 18.9761568,
+    "lon": 73.0273275
+  },
+  "tags": {
+    "building": "yes",
+    "name": "CIDCO Ulwe Node Office",
+    "office": "government"
+  }
+},
+{
+  "type": "way",
+  "id": 603997572,
+  "center": {
+    "lat": 19.0739802,
+    "lon": 73.0950781
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "tertiary",
+    "layer": "1",
+    "name": "Taloja Bridge",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 603997574,
+  "center": {
+    "lat": 19.0740499,
+    "lon": 73.0951300
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "tertiary",
+    "layer": "1",
+    "name": "Taloja Bridge",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 604541040,
+  "center": {
+    "lat": 19.0777294,
+    "lon": 73.0936139
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Taloja Phase-I"
+  }
+},
+{
+  "type": "way",
+  "id": 604590800,
+  "center": {
+    "lat": 19.0275741,
+    "lon": 73.1008101
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Kalamboli Bus Depot",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "way",
+  "id": 638949176,
+  "center": {
+    "lat": 19.0645055,
+    "lon": 73.0944055
+  },
+  "tags": {
+    "highway": "unclassified",
+    "name": "Taloja Phase 2 road"
+  }
+},
+{
+  "type": "way",
+  "id": 642215376,
+  "center": {
+    "lat": 18.9757262,
+    "lon": 73.0281187
+  },
+  "tags": {
+    "amenity": "fire_station",
+    "name": "Ulwe Fire Station",
+    "operator": "NMMC"
+  }
+},
+{
+  "type": "way",
+  "id": 656417190,
+  "center": {
+    "lat": 19.0303169,
+    "lon": 73.0631056
+  },
+  "tags": {
+    "highway": "motorway",
+    "lanes": "3",
+    "maxspeed": "80",
+    "maxspeed:type": "sign",
+    "name": "Kharghar Flyover",
+    "name:hi": "खारघर फ्लाईओवर",
+    "name:mr": "खारघर उड्डाणपूल",
+    "oneway": "yes",
+    "ref": "SPH"
+  }
+},
+{
+  "type": "way",
+  "id": 656427484,
+  "center": {
+    "lat": 19.0298313,
+    "lon": 73.0634696
+  },
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Kharghar Station Road",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 656427486,
+  "center": {
+    "lat": 19.0348228,
+    "lon": 73.0705405
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "tertiary",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "name": "Kharghar Station Road",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 656427488,
+  "center": {
+    "lat": 19.0351656,
+    "lon": 73.0710381
+  },
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Kharghar Station Road",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 656427489,
+  "center": {
+    "lat": 19.0347574,
+    "lon": 73.0705909
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "tertiary",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "name": "Kharghar Station Road",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 656427494,
+  "center": {
+    "lat": 19.0343134,
+    "lon": 73.0692328
+  },
+  "tags": {
+    "highway": "motorway",
+    "lanes": "3",
+    "maxspeed": "80",
+    "maxspeed:type": "sign",
+    "name": "Kharghar Flyover",
+    "name:hi": "खारघर फ्लाईओवर",
+    "name:mr": "खारघर उड्डाणपूल",
+    "oneway": "yes",
+    "ref": "SPH"
+  }
+},
+{
+  "type": "way",
+  "id": 661357974,
+  "center": {
+    "lat": 19.0254981,
+    "lon": 73.0587354
+  },
+  "tags": {
+    "highway": "footway",
+    "layer": "-1",
+    "lit": "yes",
+    "name": "Kharghar Station Subway (West)",
+    "surface": "paved",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 661674521,
+  "center": {
+    "lat": 19.0260351,
+    "lon": 73.0597541
+  },
+  "tags": {
+    "highway": "footway",
+    "layer": "-1",
+    "lit": "yes",
+    "name": "Kharghar Station Subway (East)",
+    "surface": "paved",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 686895593,
+  "center": {
+    "lat": 19.0466939,
+    "lon": 73.0792674
+  },
+  "tags": {
+    "addr:city": "Navi Mumbai",
+    "addr:postcode": "410210",
+    "addr:street": "sector 18",
+    "description": "A place where people go to walk on a walking track, kids play football, couples sit to talk by the lake and strays dogs are petted by humans. Great park and lake!",
+    "dog": "yes",
+    "leisure": "park",
+    "name": "Kharghar Park",
+    "opening_hours": "24/7",
+    "operator": "Public",
+    "smoking": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 778610880,
+  "center": {
+    "lat": 19.0934628,
+    "lon": 73.1293244
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "layer": "1",
+    "name": "Taloja Bypass",
+    "source": "Yahoo"
+  }
+},
+{
+  "type": "way",
+  "id": 778610881,
+  "center": {
+    "lat": 19.0914538,
+    "lon": 73.1295577
+  },
+  "tags": {
+    "highway": "secondary",
+    "name": "Taloja Bypass",
+    "oneway": "yes",
+    "source": "Yahoo"
+  }
+},
+{
+  "type": "way",
+  "id": 780474480,
+  "center": {
+    "lat": 19.1507409,
+    "lon": 73.1195101
+  },
+  "tags": {
+    "highway": "secondary",
+    "name": "Taloja Bypass",
+    "source": "Yahoo"
+  }
+},
+{
+  "type": "way",
+  "id": 780474481,
+  "center": {
+    "lat": 19.1482485,
+    "lon": 73.1201573
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "secondary",
+    "layer": "1",
+    "name": "Taloja Bypass",
+    "source": "Yahoo"
+  }
+},
+{
+  "type": "way",
+  "id": 782911142,
+  "center": {
+    "lat": 19.0167212,
+    "lon": 73.0948425
+  },
+  "tags": {
+    "amenity": "crematorium",
+    "name": "Vaikunt Dham, Kamothe",
+    "religion": "hindu"
+  }
+},
+{
+  "type": "way",
+  "id": 813840866,
+  "center": {
+    "lat": 18.9744615,
+    "lon": 73.0361703
+  },
+  "tags": {
+    "alt_name": "Amra Marg",
+    "dual_carriageway": "yes",
+    "embankment": "yes",
+    "expressway": "yes",
+    "highway": "trunk",
+    "lanes": "4",
+    "maxspeed": "60",
+    "name": "Ulwe Flyover",
+    "oneway": "yes",
+    "ref": "NH348A;MSH104",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 813840867,
+  "center": {
+    "lat": 18.9744862,
+    "lon": 73.0359867
+  },
+  "tags": {
+    "alt_name": "Amra Marg",
+    "dual_carriageway": "yes",
+    "embankment": "yes",
+    "expressway": "yes",
+    "highway": "trunk",
+    "lanes": "4",
+    "maxspeed": "60",
+    "name": "Ulwe Flyover",
+    "oneway": "yes",
+    "ref": "NH348A;MSH104",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 815230514,
+  "center": {
+    "lat": 18.9681217,
+    "lon": 73.0356818
+  },
+  "tags": {
+    "alt_name": "Amra Marg",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "highway": "trunk",
+    "lanes": "6",
+    "layer": "1",
+    "maxspeed": "60",
+    "name": "Ulwe Flyover",
+    "oneway": "yes",
+    "ref": "NH348A",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 815230515,
+  "center": {
+    "lat": 18.9676614,
+    "lon": 73.0358451
+  },
+  "tags": {
+    "alt_name": "Amra Marg",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "highway": "trunk",
+    "lanes": "6",
+    "layer": "1",
+    "maxspeed": "60",
+    "name": "Ulwe Flyover",
+    "oneway": "yes",
+    "ref": "NH348A",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 815230519,
+  "center": {
+    "lat": 18.9651825,
+    "lon": 73.0085601
+  },
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway_link",
+    "horse": "no",
+    "name": "Ulwe Exit",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 820899014,
+  "center": {
+    "lat": 19.0761119,
+    "lon": 73.0940495
+  },
+  "tags": {
+    "addr:district": "Raigad",
+    "addr:full": "Taloja Phase 1 Road, Sector 14, Taloja Panchanand, Taloja, Navi Mumbai",
+    "addr:postcode": "410208",
+    "addr:state": "Maharastra",
+    "amenity": "hospital",
+    "building": "yes",
+    "healthcare": "hospital",
+    "name": "Taloja Multispeciality Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "way",
+  "id": 882677115,
+  "center": {
+    "lat": 19.0766868,
+    "lon": 73.0901728
+  },
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Taloja Underpass",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 882677116,
+  "center": {
+    "lat": 19.0767223,
+    "lon": 73.0901030
+  },
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Taloja Underpass",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 882677117,
+  "center": {
+    "lat": 19.0754177,
+    "lon": 73.0889106
+  },
+  "tags": {
+    "covered": "yes",
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Taloja Underpass",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 882677118,
+  "center": {
+    "lat": 19.0754527,
+    "lon": 73.0889263
+  },
+  "tags": {
+    "covered": "yes",
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Taloja Underpass",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 882677119,
+  "center": {
+    "lat": 19.0750203,
+    "lon": 73.0898322
+  },
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "layer": "-1",
+    "name": "Taloja Railway Underpass",
+    "oneway": "yes",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 882677120,
+  "center": {
+    "lat": 19.0749598,
+    "lon": 73.0898547
+  },
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "layer": "-1",
+    "name": "Taloja Railway Underpass",
+    "oneway": "yes",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 901462211,
+  "center": {
+    "lat": 19.0173736,
+    "lon": 73.0954848
+  },
+  "tags": {
+    "addr:city": "navi mumbai",
+    "addr:housenumber": "Prem Aangan",
+    "addr:postcode": "410209",
+    "addr:street": "khandeshwar, plot 51,sector 10",
+    "landuse": "residential",
+    "name": "Prem Aangan society,kamothe",
+    "residential": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 910261346,
+  "center": {
+    "lat": 19.0722327,
+    "lon": 73.0927175
+  },
+  "tags": {
+    "man_made": "wastewater_plant",
+    "name": "Taloja Phase-I Waste Water Plant"
+  }
+},
+{
+  "type": "way",
+  "id": 966029979,
+  "center": {
+    "lat": 18.8670278,
+    "lon": 72.9361729
+  },
+  "tags": {
+    "ele": "305",
+    "historic": "fort",
+    "name": "Dronagiri fort",
+    "natural": "peak"
+  }
+},
+{
+  "type": "way",
+  "id": 988928083,
+  "center": {
+    "lat": 18.8810198,
+    "lon": 72.9645708
+  },
+  "tags": {
+    "landuse": "railway",
+    "name": "Dronagiri Railway Station"
+  }
+},
+{
+  "type": "way",
+  "id": 1021026639,
+  "center": {
+    "lat": 19.0401916,
+    "lon": 73.0598065
+  },
+  "tags": {
+    "amenity": "university",
+    "name": "Saraswati College of Engineering, Kharghar",
+    "website": "https://engineering.saraswatikharghar.edu.in/"
+  }
+},
+{
+  "type": "way",
+  "id": 1021062084,
+  "center": {
+    "lat": 19.0365104,
+    "lon": 73.0702648
+  },
+  "tags": {
+    "landuse": "industrial",
+    "name": "Kharghar Water Station"
+  }
+},
+{
+  "type": "way",
+  "id": 1064335319,
+  "center": {
+    "lat": 18.9991344,
+    "lon": 73.0377577
+  },
+  "tags": {
+    "aeroway": "heliport",
+    "name": "Navi Mumbai International Airport Heliport"
+  }
+},
+{
+  "type": "way",
+  "id": 1078132265,
+  "center": {
+    "lat": 18.9670751,
+    "lon": 73.0357881
+  },
+  "tags": {
+    "alt_name": "Amra Marg",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "highway": "trunk",
+    "lanes": "6",
+    "maxspeed": "60",
+    "name": "Ulwe Flyover",
+    "oneway": "yes",
+    "ref": "NH348A",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1078132269,
+  "center": {
+    "lat": 18.9663235,
+    "lon": 73.0359507
+  },
+  "tags": {
+    "alt_name": "Amra Marg",
+    "dual_carriageway": "yes",
+    "expressway": "yes",
+    "highway": "trunk",
+    "lanes": "6",
+    "maxspeed": "60",
+    "name": "Ulwe Flyover",
+    "oneway": "yes",
+    "ref": "NH348A",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1078452508,
+  "center": {
+    "lat": 19.0244741,
+    "lon": 73.0599777
+  },
+  "tags": {
+    "landuse": "construction",
+    "name": "PMAY Kharghar"
+  }
+},
+{
+  "type": "way",
+  "id": 1085669597,
+  "center": {
+    "lat": 19.0324121,
+    "lon": 73.0647304
+  },
+  "tags": {
+    "landuse": "commercial",
+    "name": "CIDCO Office - Kharghar",
+    "office": "government"
+  }
+},
+{
+  "type": "way",
+  "id": 1124136594,
+  "center": {
+    "lat": 19.0931412,
+    "lon": 73.1293445
+  },
+  "tags": {
+    "highway": "secondary",
+    "name": "Taloja Bypass",
+    "source": "Yahoo"
+  }
+},
+{
+  "type": "way",
+  "id": 1153705943,
+  "center": {
+    "lat": 19.0732370,
+    "lon": 73.0695692
+  },
+  "tags": {
+    "intermittent": "no",
+    "name": "Kharghar Lake",
+    "natural": "water",
+    "salt": "no",
+    "tidal": "no",
+    "water": "lake"
+  }
+},
+{
+  "type": "way",
+  "id": 1205115115,
+  "center": {
+    "lat": 19.0733496,
+    "lon": 73.0791916
+  },
+  "tags": {
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "name": "Taloja Jail Road",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1206828664,
+  "center": {
+    "lat": 18.9724699,
+    "lon": 73.0339212
+  },
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "3",
+    "lit": "yes",
+    "name": "Ulwe Main Road",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1238656173,
+  "center": {
+    "lat": 19.0262508,
+    "lon": 73.1054792
+  },
+  "tags": {
+    "alt_name": "Kalamboli Road",
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Kalamboli Marg",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1238852046,
+  "center": {
+    "lat": 19.0178663,
+    "lon": 73.1062270
+  },
+  "tags": {
+    "highway": "trunk",
+    "junction": "roundabout",
+    "lanes": "5",
+    "motor_vehicle": "yes",
+    "name": "Kalamboli Circle",
+    "oneway": "yes",
+    "ref": "NH548",
+    "source": "GPS",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1238852050,
+  "center": {
+    "lat": 19.0262688,
+    "lon": 73.1012920
+  },
+  "tags": {
+    "alt_name": "Kalamboli Road",
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Kalamboli Marg",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1245315040,
+  "center": {
+    "lat": 18.9660734,
+    "lon": 73.0090502
+  },
+  "tags": {
+    "bicycle": "no",
+    "bridge": "yes",
+    "foot": "no",
+    "highway": "motorway_link",
+    "horse": "no",
+    "lanes": "2",
+    "layer": "1",
+    "maxspeed": "40",
+    "name": "Ulwe Exit",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1271678112,
+  "center": {
+    "lat": 19.0262574,
+    "lon": 73.1056952
+  },
+  "tags": {
+    "alt_name": "Kalamboli Road",
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Kalamboli Marg",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1291991854,
+  "center": {
+    "lat": 19.0657898,
+    "lon": 73.0972139
+  },
+  "tags": {
+    "highway": "tertiary",
+    "name": "Taloja Phase 2 road",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1302829772,
+  "center": {
+    "lat": 18.9955077,
+    "lon": 73.1166470
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "name": "New Panvel Flyover",
+    "oneway": "yes",
+    "ref": "SH54",
+    "source": "Yahoo hires;GPS"
+  }
+},
+{
+  "type": "way",
+  "id": 1302829773,
+  "center": {
+    "lat": 18.9948065,
+    "lon": 73.1152631
+  },
+  "tags": {
+    "embankment": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "name": "New Panvel Flyover",
+    "oneway": "yes",
+    "ref": "SH54",
+    "source": "Yahoo hires;GPS"
+  }
+},
+{
+  "type": "way",
+  "id": 1302829774,
+  "center": {
+    "lat": 18.9962193,
+    "lon": 73.1181452
+  },
+  "tags": {
+    "embankment": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "name": "New Panvel Flyover",
+    "oneway": "yes",
+    "ref": "SH54",
+    "source": "Yahoo hires;GPS"
+  }
+},
+{
+  "type": "way",
+  "id": 1302829775,
+  "center": {
+    "lat": 18.9961546,
+    "lon": 73.1181864
+  },
+  "tags": {
+    "embankment": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "name": "New Panvel Flyover",
+    "oneway": "yes",
+    "ref": "SH54",
+    "source": "Yahoo hires;GPS"
+  }
+},
+{
+  "type": "way",
+  "id": 1304970161,
+  "center": {
+    "lat": 19.0261609,
+    "lon": 73.1012918
+  },
+  "tags": {
+    "alt_name": "Kalamboli Road",
+    "highway": "secondary",
+    "lanes": "2",
+    "name": "Kalamboli Marg",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1334817348,
+  "center": {
+    "lat": 18.9966354,
+    "lon": 73.1190110
+  },
+  "tags": {
+    "area": "yes",
+    "junction": "yes",
+    "name": "HDFC Circle, New Panvel"
+  }
+},
+{
+  "type": "way",
+  "id": 1351203043,
+  "center": {
+    "lat": 18.9630236,
+    "lon": 73.0094399
+  },
+  "tags": {
+    "bicycle": "no",
+    "foot": "no",
+    "highway": "motorway_link",
+    "horse": "no",
+    "name": "Ulwe Exit",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1390673691,
+  "center": {
+    "lat": 19.0341438,
+    "lon": 73.0697004
+  },
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Kharghar Station Road",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1390998153,
+  "center": {
+    "lat": 19.0265548,
+    "lon": 73.0589236
+  },
+  "tags": {
+    "amenity": "bus_station",
+    "name": "Kharghar Railway Station"
+  }
+},
+{
+  "type": "way",
+  "id": 1392748863,
+  "center": {
+    "lat": 19.0761630,
+    "lon": 73.0881933
+  },
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Taloja Underpass",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1392748864,
+  "center": {
+    "lat": 19.0762023,
+    "lon": 73.0882077
+  },
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Taloja Underpass",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1392812357,
+  "center": {
+    "lat": 19.0321531,
+    "lon": 73.0660209
+  },
+  "tags": {
+    "alt_name": "Sion Panvel Highway",
+    "bridge": "yes",
+    "highway": "motorway",
+    "lanes": "3",
+    "layer": "1",
+    "maxspeed": "80",
+    "maxspeed:type": "sign",
+    "name": "Kharghar Flyover",
+    "name:hi": "खारघर फ्लाईओवर",
+    "name:mr": "खारघर उड्डाणपूल",
+    "oneway": "yes",
+    "ref": "SPH"
+  }
+},
+{
+  "type": "way",
+  "id": 1392812358,
+  "center": {
+    "lat": 19.0337237,
+    "lon": 73.0681198
+  },
+  "tags": {
+    "alt_name": "Sion Panvel Highway",
+    "embankment": "yes",
+    "highway": "motorway",
+    "lanes": "3",
+    "maxspeed": "80",
+    "maxspeed:type": "sign",
+    "name": "Kharghar Flyover",
+    "name:hi": "खारघर फ्लाईओवर",
+    "name:mr": "खारघर उड्डाणपूल",
+    "oneway": "yes",
+    "ref": "SPH"
+  }
+},
+{
+  "type": "way",
+  "id": 1392812359,
+  "center": {
+    "lat": 19.0308366,
+    "lon": 73.0640986
+  },
+  "tags": {
+    "alt_name": "Sion Panvel Highway",
+    "embankment": "yes",
+    "highway": "motorway",
+    "lanes": "3",
+    "maxspeed": "80",
+    "maxspeed:type": "sign",
+    "name": "Kharghar Flyover",
+    "name:hi": "खारघर फ्लाईओवर",
+    "name:mr": "खारघर उड्डाणपूल",
+    "oneway": "yes",
+    "ref": "SPH"
+  }
+},
+{
+  "type": "way",
+  "id": 1392812360,
+  "center": {
+    "lat": 19.0322367,
+    "lon": 73.0659485
+  },
+  "tags": {
+    "alt_name": "Sion Panvel Highway",
+    "bridge": "yes",
+    "highway": "motorway",
+    "lanes": "3",
+    "layer": "1",
+    "maxspeed": "80",
+    "maxspeed:type": "sign",
+    "name": "Kharghar Flyover",
+    "name:hi": "खारघर फ्लाईओवर",
+    "name:mr": "खारघर उड्डाणपूल",
+    "oneway": "yes",
+    "ref": "SPH"
+  }
+},
+{
+  "type": "way",
+  "id": 1413795344,
+  "center": {
+    "lat": 18.9886968,
+    "lon": 73.0685724
+  },
+  "tags": {
+    "amenity": "fire_station",
+    "building": "yes",
+    "name": "Dinkar Balu Patil Navi Mumbai International Airport Fire Station"
+  }
+},
+{
+  "type": "way",
+  "id": 1413995860,
+  "center": {
+    "lat": 18.9881229,
+    "lon": 73.0372878
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "trunk",
+    "lanes": "3",
+    "layer": "1",
+    "name": "Navi Mumbai International Airport Road",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1413995865,
+  "center": {
+    "lat": 18.9895232,
+    "lon": 73.0456646
+  },
+  "tags": {
+    "highway": "trunk",
+    "lanes": "4",
+    "name": "Navi Mumbai International Airport Road",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1413995866,
+  "center": {
+    "lat": 18.9890485,
+    "lon": 73.0454922
+  },
+  "tags": {
+    "highway": "trunk",
+    "lanes": "6",
+    "lit": "yes",
+    "name": "Navi Mumbai International Airport Road",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1413995877,
+  "center": {
+    "lat": 18.9897181,
+    "lon": 73.0535722
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "layer": "1",
+    "lit": "yes",
+    "maxspeed": "30",
+    "name": "Navi Mumbai International Airport Road",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1424788212,
+  "center": {
+    "lat": 18.9703885,
+    "lon": 73.0354442
+  },
+  "tags": {
+    "alt_name": "Amra Marg",
+    "dual_carriageway": "yes",
+    "embankment": "yes",
+    "expressway": "yes",
+    "highway": "trunk",
+    "lanes": "4",
+    "maxspeed": "60",
+    "name": "Ulwe Flyover",
+    "oneway": "yes",
+    "ref": "NH348A;MSH104",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1424788213,
+  "center": {
+    "lat": 18.9720101,
+    "lon": 73.0351917
+  },
+  "tags": {
+    "alt_name": "Amra Marg",
+    "dual_carriageway": "yes",
+    "embankment": "yes",
+    "expressway": "yes",
+    "highway": "trunk",
+    "lanes": "4",
+    "maxspeed": "60",
+    "name": "Ulwe Flyover",
+    "oneway": "yes",
+    "ref": "NH348A;MSH104",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1424788214,
+  "center": {
+    "lat": 18.9720225,
+    "lon": 73.0350342
+  },
+  "tags": {
+    "alt_name": "Amra Marg",
+    "dual_carriageway": "yes",
+    "embankment": "yes",
+    "expressway": "yes",
+    "highway": "trunk",
+    "lanes": "4",
+    "maxspeed": "60",
+    "name": "Ulwe Flyover",
+    "oneway": "yes",
+    "ref": "NH348A;MSH104",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1424788215,
+  "center": {
+    "lat": 18.9703777,
+    "lon": 73.0352828
+  },
+  "tags": {
+    "alt_name": "Amra Marg",
+    "dual_carriageway": "yes",
+    "embankment": "yes",
+    "expressway": "yes",
+    "highway": "trunk",
+    "lanes": "4",
+    "maxspeed": "60",
+    "name": "Ulwe Flyover",
+    "oneway": "yes",
+    "ref": "NH348A;MSH104",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1462029617,
+  "center": {
+    "lat": 18.9884820,
+    "lon": 73.0378250
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "trunk",
+    "lanes": "3",
+    "layer": "1",
+    "name": "Navi Mumbai International Airport Road",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1462029618,
+  "center": {
+    "lat": 18.9886841,
+    "lon": 73.0394543
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "trunk",
+    "lanes": "5",
+    "layer": "1",
+    "name": "Navi Mumbai International Airport Road",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1462029619,
+  "center": {
+    "lat": 18.9884024,
+    "lon": 73.0394943
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "trunk",
+    "lanes": "5",
+    "layer": "1",
+    "maxspeed": "5",
+    "name": "Navi Mumbai International Airport Road",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1463401706,
+  "center": {
+    "lat": 18.9896498,
+    "lon": 73.0497543
+  },
+  "tags": {
+    "highway": "trunk",
+    "lanes": "4",
+    "lit": "yes",
+    "name": "Navi Mumbai International Airport Road",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1463406294,
+  "center": {
+    "lat": 18.9895173,
+    "lon": 73.0496034
+  },
+  "tags": {
+    "highway": "trunk",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Navi Mumbai International Airport Road",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1463406295,
+  "center": {
+    "lat": 18.9902064,
+    "lon": 73.0567667
+  },
+  "tags": {
+    "embankment": "yes",
+    "highway": "trunk",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Navi Mumbai International Airport Road",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1463406296,
+  "center": {
+    "lat": 18.9906844,
+    "lon": 73.0529045
+  },
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "lit": "yes",
+    "name": "Navi Mumbai International Airport Road",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1465033698,
+  "center": {
+    "lat": 18.9885801,
+    "lon": 73.0415116
+  },
+  "tags": {
+    "highway": "trunk",
+    "lanes": "6",
+    "lit": "yes",
+    "name": "Navi Mumbai International Airport Road",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1474117601,
+  "center": {
+    "lat": 19.0331786,
+    "lon": 73.0682997
+  },
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Kharghar Station Road",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1474117602,
+  "center": {
+    "lat": 19.0327384,
+    "lon": 73.0676604
+  },
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Kharghar Station Road",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1474126630,
+  "center": {
+    "lat": 19.0659377,
+    "lon": 73.0970794
+  },
+  "tags": {
+    "highway": "tertiary",
+    "name": "Taloja Phase 2 road",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1474126631,
+  "center": {
+    "lat": 19.0696293,
+    "lon": 73.1010586
+  },
+  "tags": {
+    "highway": "tertiary",
+    "name": "Taloja Phase 2 road"
+  }
+},
+{
+  "type": "way",
+  "id": 1474126635,
+  "center": {
+    "lat": 19.0678083,
+    "lon": 73.1002097
+  },
+  "tags": {
+    "highway": "tertiary",
+    "name": "Taloja Phase 2 road",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1474128282,
+  "center": {
+    "lat": 19.0353720,
+    "lon": 73.0714244
+  },
+  "tags": {
+    "highway": "residential",
+    "lanes": "2",
+    "lit": "yes",
+    "name": "Kharghar Station Road",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1474163472,
+  "center": {
+    "lat": 18.9719738,
+    "lon": 73.0353066
+  },
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "3",
+    "lit": "yes",
+    "name": "Ulwe Main Road",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1474163473,
+  "center": {
+    "lat": 18.9720152,
+    "lon": 73.0351309
+  },
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "3",
+    "lit": "yes",
+    "name": "Ulwe Main Road",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1474163474,
+  "center": {
+    "lat": 18.9719265,
+    "lon": 73.0351205
+  },
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "3",
+    "lit": "yes",
+    "name": "Ulwe Main Road",
+    "oneway": "yes",
+    "surface": "asphalt",
+    "tunnel": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1474163475,
+  "center": {
+    "lat": 18.9719530,
+    "lon": 73.0353053
+  },
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "3",
+    "lit": "yes",
+    "name": "Ulwe Main Road",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1490927028,
+  "center": {
+    "lat": 18.9666728,
+    "lon": 73.0089964
+  },
+  "tags": {
+    "bicycle": "no",
+    "bridge": "yes",
+    "foot": "no",
+    "highway": "motorway_link",
+    "horse": "no",
+    "layer": "1",
+    "name": "Ulwe Exit",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1516844022,
+  "center": {
+    "lat": 19.0649313,
+    "lon": 73.0953386
+  },
+  "tags": {
+    "highway": "unclassified",
+    "name": "Taloja Phase 2 road"
+  }
+},
+{
+  "type": "way",
+  "id": 1517351362,
+  "center": {
+    "lat": 18.9912075,
+    "lon": 73.0560234
+  },
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "lit": "yes",
+    "name": "Navi Mumbai International Airport Road",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1517351364,
+  "center": {
+    "lat": 18.9907757,
+    "lon": 73.0570353
+  },
+  "tags": {
+    "highway": "trunk",
+    "lanes": "3",
+    "lit": "yes",
+    "name": "Navi Mumbai International Airport Road",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1531393867,
+  "center": {
+    "lat": 18.9615758,
+    "lon": 73.1465394
+  },
+  "tags": {
+    "cables": "6",
+    "circuits": "2",
+    "frequency": "50",
+    "name": "220 KV Kalwa Taloja DCDC",
+    "power": "line",
+    "voltage": "220000"
+  }
+},
+{
+  "type": "way",
+  "id": 1531393869,
+  "center": {
+    "lat": 19.0979339,
+    "lon": 73.1145681
+  },
+  "tags": {
+    "cables": "6",
+    "circuits": "2",
+    "frequency": "50",
+    "name": "400 KV LILO on Talegaon_Kalwa for Kharghar",
+    "power": "line",
+    "voltage": "400000"
+  }
+},
+{
+  "type": "way",
+  "id": 1531393872,
+  "center": {
+    "lat": 19.1159396,
+    "lon": 73.1102870
+  },
+  "tags": {
+    "cables": "3",
+    "circuits": "1",
+    "frequency": "50",
+    "name": "Talegaon Kharghar-kalwa 400 KV line_DCDC",
+    "power": "line",
+    "voltage": "400000"
+  }
+},
+{
+  "type": "way",
+  "id": 1531393873,
+  "center": {
+    "lat": 19.1408888,
+    "lon": 73.0493280
+  },
+  "tags": {
+    "cables": "6",
+    "circuits": "2",
+    "frequency": "50",
+    "name": "Talegaon Kharghar-kalwa 400 KV line_DCDC",
+    "power": "line",
+    "voltage": "400000"
+  }
+},
+{
+  "type": "way",
+  "id": 1531393874,
+  "center": {
+    "lat": 19.0793197,
+    "lon": 73.0855059
+  },
+  "tags": {
+    "cables": "6",
+    "name": "400 KV LILO on Talegaon_Kalwa for Kharghar",
+    "power": "line",
+    "voltage": "400000"
+  }
+},
+{
+  "type": "way",
+  "id": 1558061678,
+  "center": {
+    "lat": 19.0671442,
+    "lon": 73.0989833
+  },
+  "tags": {
+    "highway": "tertiary",
+    "name": "Taloja Phase 2 road",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1560094083,
+  "center": {
+    "lat": 19.0642970,
+    "lon": 73.0940190
+  },
+  "tags": {
+    "highway": "tertiary",
+    "name": "Taloja Phase 2 road"
+  }
+},
+{
+  "type": "way",
+  "id": 1571273829,
+  "center": {
+    "lat": 19.1543857,
+    "lon": 73.1028089
+  },
+  "tags": {
+    "bridge": "yes",
+    "electrified": "rail",
+    "gauge": "1435",
+    "layer": "5",
+    "name": "Orange Line Mumbai Metro (Kalyan-Taloja)",
+    "railway": "construction"
+  }
+},
+{
+  "type": "way",
+  "id": 1572418913,
+  "center": {
+    "lat": 19.0703841,
+    "lon": 73.1004286
+  },
+  "tags": {
+    "highway": "tertiary",
+    "name": "Taloja Phase 2 road",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1572418914,
+  "center": {
+    "lat": 19.0704116,
+    "lon": 73.1004702
+  },
+  "tags": {
+    "highway": "tertiary",
+    "name": "Taloja Phase 2 road",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "relation",
+  "id": 5288675,
+  "center": {
+    "lat": 19.0389374,
+    "lon": 73.0803170
+  },
+  "tags": {
+    "addr:city": "Kharghar, Navi Mumbai",
+    "addr:housenumber": "Plot Number 31, Sector 15",
+    "addr:postcode": "410210",
+    "addr:street": "Vastu Vihar Marg",
+    "amenity": "school",
+    "grades": "0-12",
+    "name": "DAV International School, Kharghar",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 11511667,
+  "center": {
+    "lat": 19.0257729,
+    "lon": 73.0591845
+  },
+  "tags": {
+    "name": "Kharghar",
+    "network": "Mumbai Suburban Railway",
+    "operator": "Central Railway",
+    "public_transport": "stop_area",
+    "ref": "KHAG",
+    "type": "public_transport"
+  }
+},
+{
+  "type": "relation",
+  "id": 17010436,
+  "center": {
+    "lat": 19.0529019,
+    "lon": 73.0068851
+  },
+  "tags": {
+    "from": "Ghatkopar Bus Station",
+    "name": "Bus C-53: Ghatkopar Bus Station => Kalamboli Bus Station",
+    "network": "BEST",
+    "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+    "public_transport:version": "2",
+    "ref": "C-53",
+    "route": "bus",
+    "to": "Kalamboli Bus Station",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 17013479,
+  "center": {
+    "lat": 19.0524053,
+    "lon": 73.0068052
+  },
+  "tags": {
+    "from": "Kalamboli Bus Station",
+    "name": "Bus C-53: Kalamboli Bus Station => Ghatkopar Bus Station",
+    "network": "BEST",
+    "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+    "public_transport:version": "2",
+    "ref": "C-53",
+    "route": "bus",
+    "to": "Ghatkopar Bus Station",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 17899430,
+  "center": {
+    "lat": 19.0484946,
+    "lon": 72.9922834
+  },
+  "tags": {
+    "from": "Jalvayu Vihar Kharghar",
+    "name": "Bus 504LTD: Jalvayu Vihar Kharghar => Deonar Depot",
+    "network": "BEST",
+    "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+    "public_transport:version": "2",
+    "ref": "504LTD",
+    "route": "bus",
+    "to": "Deonar Depot",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 17899431,
+  "center": {
+    "lat": 19.0486359,
+    "lon": 72.9922454
+  },
+  "tags": {
+    "from": "Deonar Depot",
+    "name": "Bus 504LTD: Deonar Depot => Jalvayu Vihar Kharghar",
+    "network": "BEST",
+    "operator": "The Brihanmumbai Electric Supply & Transport Undertaking",
+    "public_transport:version": "2",
+    "ref": "504LTD",
+    "route": "bus",
+    "to": "Jalvayu Vihar Kharghar",
+    "type": "route"
+  }
+}
+
+  ]
+}

@@ -1,0 +1,1 @@
+{"type":"Topology","arcs":[[[0,99999],[99999,0],[0,-77272],[-57894,-22727],[-42105,99999]]],"transform":{"scale":[1.900019000189926e-7,2.2000220002198484e-7],"translate":[-5.358,36.119]},"objects":{"GIB":{"type":"GeometryCollection","geometries":[{"arcs":[[0]],"type":"Polygon","properties":{"fid":"GIB+00?","name":"Gibraltar"}}]}}}

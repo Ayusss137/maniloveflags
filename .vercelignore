@@ -1,0 +1,12 @@
+# Not needed on the live site. Leading "/" = only the top-level folder
+# (without it, "data/" would also drop public/data and break the map).
+/raw/
+/data/
+/scripts/*.py
+/scripts/__pycache__/
+/node_modules/
+/.vercel/
+*.bak
+.env
+.env.*
+/README.md

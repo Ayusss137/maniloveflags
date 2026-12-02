@@ -1,0 +1,12 @@
+node_modules/
+/data/db.json
+/data/db.json.tmp
+.env
+.env.*
+.vercel/
+__pycache__/
+.env.local
+*.bak
+/scripts/__pycache__/
+.vercel
+.env*

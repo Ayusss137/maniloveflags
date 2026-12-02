@@ -1,0 +1,1 @@
+{"type":"Topology","arcs":[[[99999,100000],[-22222,-100000],[-77777,33333],[99999,66667]]],"transform":{"scale":[9.000090000886139e-8,3.0000000000001136e-8],"translate":[150,-16.137]},"objects":{"CSI":{"type":"GeometryCollection","geometries":[{"arcs":[[0]],"type":"Polygon","properties":{"fid":"CSI+00?","name":"Coral Sea Islands"}}]}}}

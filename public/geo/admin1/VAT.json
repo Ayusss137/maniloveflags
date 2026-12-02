@@ -1,0 +1,1 @@
+{"type":"Topology","arcs":[[[0,99999],[99999,0],[0,-99999],[-99999,0],[0,99999]]],"transform":{"scale":[1.0000100001012231e-8,1.0000100001047759e-8],"translate":[12.453,41.903]},"objects":{"VAT":{"type":"GeometryCollection","geometries":[{"arcs":[[0]],"type":"Polygon","properties":{"fid":"VAT+00?","name":"Vatican"}}]}}}

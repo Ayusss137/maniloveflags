@@ -1,0 +1,1 @@
+{"type":"Topology","arcs":[[[75757,99999],[24242,-68965],[-60605,-31034],[-39394,96551],[75757,3448]]],"transform":{"scale":[3.300033000328707e-7,5.800058000579988e-7],"translate":[113.534,22.104999999999997]},"objects":{"MAC":{"type":"GeometryCollection","geometries":[{"arcs":[[0]],"type":"Polygon","properties":{"fid":"MO-M","name":"Macau"}}]}}}

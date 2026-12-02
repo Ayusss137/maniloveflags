@@ -1,0 +1,1 @@
+{"type":"Topology","arcs":[[[99999,0],[-99999,32584],[99999,67415],[0,-99999]]],"transform":{"scale":[8.900089000889873e-7,8.900089000889873e-7],"translate":[-63.107,18.033]},"objects":{"MAF":{"type":"GeometryCollection","geometries":[{"arcs":[[0]],"type":"Polygon","properties":{"fid":"MAF-5145","name":"St. Martin"}}]}}}
